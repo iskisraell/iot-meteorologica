@@ -166,7 +166,7 @@ void escreverLinha(int linha, const String &texto) {
 
 void exibirLeituraNoLcd(float temperatura, float umidade, bool envioOk) {
     escreverLinha(0, "IoT Meteorologica");
-    escreverLinha(1, "Temp: " + String(temperatura, 1) + " C  [" + statusTermico(temperatura) + "]");
+    escreverLinha(1, "T:" + String(temperatura, 1) + "C [" + statusTermico(temperatura) + "]");  // cabe nas 20 colunas
     escreverLinha(2, "Umid: " + String(umidade, 1) + " %");
     escreverLinha(3, WiFi.status() == WL_CONNECTED
                           ? (envioOk ? "API: envio OK" : "API: falha envio")
